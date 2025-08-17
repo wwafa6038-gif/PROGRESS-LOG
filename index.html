@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <title>PROGRESS LOG</title>
+   <!-- وصف الموقع -->
+<meta name="description" content="احتفظ بسجل يومك التعليمي بسهولة: دوّن ما تعلمته، التحديات، الأخطاء وخطط اليوم التالي. راقب تقدمك واستعرض أيامك السابقة بسرعة ووضوح.">
+<meta name="description" content="Keep a daily learning log easily: record what you learned, challenges, mistakes, and plans for tomorrow. Track your progress and review previous days quickly and clearly.">
+
+<!-- الكلمات المفتاحية -->
+<meta name="keywords" content="سجل يومي, دفتر يوميات, تتبع التعلم, خطة الدراسة, الأخطاء اليومية, التحديات, الأيام السابقة, تعليم, تقدم شخصي">
+<meta name="keywords" content="daily log, learning journal, progress tracker, study planner, mistakes tracker, challenges, previous days, education, personal progress">
+
+<!-- لغة الصفحة -->
+<meta name="language" content="ar, en">
+
+
+    <link rel="stylesheet" href="progresss.css">
+    <style>
+     
+    </style>
+</head>
+<body>
+      
+    <div class="container">
+        
+      <div class="header">
+
+             <h1 id="log"> Progress Log</h1>
+
+
+                 <div class="title-row">
+                     <input type="text" id="titleday" placeholder="Enter today's title...">
+                        <div id="date">Loading date...</div>
+                 </div>
+        </div>
+        
+
+      <div class="body">
+           <div class="card1">
+                <label for="learned-today">✏️ What did you learn today?</label><br>
+                <textarea id="learned-today" placeholder="Write here..."></textarea>
+           </div>
+
+             <div class="card2">
+                <label for="problems">🚧 Problems you faced</label><br>
+                <textarea id="problems" placeholder="Write here..."></textarea>
+             </div>
+
+             <div class="card3">
+                <label for="mistakes">❌ Mistakes of the day </label><br>
+                <textarea id="mistakes" placeholder="Write here..."></textarea>
+             </div>
+
+             <div class="card4">
+                <label for="plan">📅 Plan for tomorrow</label><br>
+                <textarea id="plan" placeholder="Write here..."></textarea>
+             </div>
+           <div class="card5">
+                    <label>📈 Today's Rating</label><br>
+                      <div class="stars">
+                        <i class="fa-solid fa-star" data-value="1"></i>
+                        <i class="fa-solid fa-star" data-value="2"></i>
+                        <i class="fa-solid fa-star" data-value="3"></i>
+                        <i class="fa-solid fa-star" data-value="4"></i>
+                        <i class="fa-solid fa-star" data-value="5"></i>
+                     </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <button  id="save">Save Day</button>
+             <button id="Previous">View Previous</button>
+           
+        </div>
+
+    </div>
+
+     <div id="savecard">"✅ Saved! Let’s grow more tomorrow!✨😊"</div>
+     <div id="updatecard">"✅ Updated successfully ✨😊"</div>
+
+      <div class="container2">
+
+        <div class="header2">
+             <h1 id="log"> Progress Log</h1>
+        </div>
+
+        <div class="buttons">
+
+        </div>
+        <div class="menu">
+            <table>
+                 <caption>📋 Previous Days</caption>
+                
+
+           </table>
+
+        </div>
+
+
+    </div>
+    
+    <div id="motivation">“ <span>Success</span> is the sum of small efforts, repeated day in and day out.”</div>
+
+ 
+  <script src="progress.js"></script>
+</body>
+
+</html>
